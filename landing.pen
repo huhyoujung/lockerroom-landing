@@ -1,0 +1,2390 @@
+{
+  "version": "2.8",
+  "children": [
+    {
+      "type": "frame",
+      "id": "Kidgn",
+      "x": -542,
+      "y": 0,
+      "name": "Ourpage - A안 카드형",
+      "clip": true,
+      "width": 390,
+      "fill": "#FFFFFF",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "n2cNA",
+          "name": "header",
+          "width": "fill_container",
+          "height": 52,
+          "stroke": {
+            "align": "inside",
+            "thickness": {
+              "bottom": 1
+            },
+            "fill": "#E5E7EB"
+          },
+          "padding": [
+            0,
+            20
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "oKBHL",
+              "name": "headerTitle",
+              "fill": "#111827",
+              "content": "OURPAGE",
+              "fontFamily": "Pretendard Variable",
+              "fontSize": 16,
+              "fontWeight": "600"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "h1Y6R",
+          "name": "body",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 20,
+          "children": [
+            {
+              "type": "frame",
+              "id": "iErhr",
+              "name": "cardRow",
+              "width": "fill_container",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "6XSai",
+                  "name": "card1",
+                  "width": "fill_container",
+                  "height": 140,
+                  "fill": "#F0EDE8",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 20,
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "APs1e",
+                      "name": "card1Icon",
+                      "width": 28,
+                      "height": 28,
+                      "iconFontName": "calendar",
+                      "iconFontFamily": "lucide",
+                      "fill": "#7C6A55"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "UJ7qd",
+                      "name": "card1Bottom",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "is9fa",
+                          "name": "card1Title",
+                          "fill": "#3B3128",
+                          "content": "팀 운동",
+                          "fontFamily": "Inter",
+                          "fontSize": 17,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "1OHNe",
+                          "name": "card1Desc",
+                          "fill": "#8C7B6B",
+                          "content": "예정 · 지난 운동 보기",
+                          "fontFamily": "Inter",
+                          "fontSize": 12
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "jHr3L",
+                  "name": "card2",
+                  "width": "fill_container",
+                  "height": 140,
+                  "fill": "#F0EDE8",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 20,
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "G2vG8",
+                      "name": "card2Icon",
+                      "width": 28,
+                      "height": 28,
+                      "iconFontName": "archive",
+                      "iconFontFamily": "lucide",
+                      "fill": "#7C6A55"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "72wrq",
+                      "name": "card2Bottom",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "OswlX",
+                          "name": "card2Title",
+                          "fill": "#3B3128",
+                          "content": "내 락커",
+                          "fontFamily": "Inter",
+                          "fontSize": 17,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "YHfNs",
+                          "name": "card2Desc",
+                          "fill": "#8C7B6B",
+                          "content": "프로필 · 일지 · 설정",
+                          "fontFamily": "Inter",
+                          "fontSize": 12
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "tDnFE",
+              "name": "adminCard",
+              "width": "fill_container",
+              "height": 52,
+              "fill": "#F9FAFB",
+              "cornerRadius": 12,
+              "padding": [
+                0,
+                20
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "WAfim",
+                  "name": "adminLeft",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "2S6k9",
+                      "name": "adminIcon",
+                      "width": 18,
+                      "height": 18,
+                      "iconFontName": "settings",
+                      "iconFontFamily": "lucide",
+                      "fill": "#9CA3AF"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ZoIF1",
+                      "name": "adminLabel",
+                      "fill": "#6B7280",
+                      "content": "팀 관리",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "kcCvF",
+                  "name": "adminArrow",
+                  "fill": "#D1D5DB",
+                  "content": "›",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "19sAD",
+              "name": "memberSection",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Iq8ED",
+                  "name": "memberTitle",
+                  "fill": "#9CA3AF",
+                  "content": "팀원",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "frame",
+                  "id": "pX1D3",
+                  "name": "memberList",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "4hNob",
+                      "name": "member1",
+                      "width": "fill_container",
+                      "height": 52,
+                      "gap": 12,
+                      "padding": [
+                        0,
+                        4
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "TXLiH",
+                          "name": "m1Avatar",
+                          "fill": "#E5E7EB",
+                          "width": 36,
+                          "height": 36
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Od1u3",
+                          "name": "m1Info",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "hPF5i",
+                              "name": "m1Name",
+                              "fill": "#111827",
+                              "content": "김민수",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "text",
+                              "id": "OimMk",
+                              "name": "m1Detail",
+                              "fill": "#9CA3AF",
+                              "content": "MF · 출석률 85%",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "UTzxV",
+                      "name": "member2",
+                      "width": "fill_container",
+                      "height": 52,
+                      "gap": 12,
+                      "padding": [
+                        0,
+                        4
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "HYnqg",
+                          "name": "m2Avatar",
+                          "fill": "#E5E7EB",
+                          "width": 36,
+                          "height": 36
+                        },
+                        {
+                          "type": "frame",
+                          "id": "AZP3E",
+                          "name": "m2Info",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "k1sZJ",
+                              "name": "m2Name",
+                              "fill": "#111827",
+                              "content": "이준혁",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "text",
+                              "id": "1MyqS",
+                              "name": "m2Detail",
+                              "fill": "#9CA3AF",
+                              "content": "FW · 출석률 92%",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "4PzSo",
+                      "name": "member3",
+                      "width": "fill_container",
+                      "height": 52,
+                      "gap": 12,
+                      "padding": [
+                        0,
+                        4
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "jbEHL",
+                          "name": "m3Avatar",
+                          "fill": "#E5E7EB",
+                          "width": 36,
+                          "height": 36
+                        },
+                        {
+                          "type": "frame",
+                          "id": "LJXcs",
+                          "name": "m3Info",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "bjBm2",
+                              "name": "m3Name",
+                              "fill": "#111827",
+                              "content": "박지훈",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "text",
+                              "id": "4WECd",
+                              "name": "m3Detail",
+                              "fill": "#9CA3AF",
+                              "content": "DF · 출석률 78%",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "AC2XL",
+              "name": "feedbackBanner",
+              "width": "fill_container",
+              "fill": "#F0EDE8",
+              "cornerRadius": 12,
+              "padding": 16,
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "xtOut",
+                  "name": "fbLeft",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "1kJGG",
+                      "name": "fbTitle",
+                      "fill": "#7C6A55",
+                      "content": "💌 피드백 보내기",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "VNQ6o",
+                      "name": "fbDesc",
+                      "fill": "#A0927F",
+                      "content": "더 유용하고 즐거운 락커룸을 만들어주세요",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "tg0bb",
+                  "name": "fbArrow",
+                  "fill": "#7C6A55",
+                  "content": "›",
+                  "fontFamily": "Inter",
+                  "fontSize": 22,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "GCvQ7",
+              "name": "footer",
+              "width": "fill_container",
+              "height": 48,
+              "gap": 12,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "UlBsk",
+                  "name": "ftLogout",
+                  "fill": "#9CA3AF",
+                  "content": "로그아웃",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "VdEBI",
+                  "name": "ftSep",
+                  "fill": "#D1D5DB",
+                  "content": "|",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "YUeUC",
+                  "name": "ftVersion",
+                  "fill": "#9CA3AF",
+                  "content": "v0.1.0",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "9E57C",
+                  "name": "ftSep2",
+                  "fill": "#D1D5DB",
+                  "content": "|",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "YCF0g",
+                  "name": "ftContact",
+                  "fill": "#9CA3AF",
+                  "content": "문의하기",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "Yp9Y1",
+      "x": -61,
+      "y": -27,
+      "name": "닦달하기 모달 - 리디자인",
+      "width": 375,
+      "height": 680,
+      "fill": "rgba(0,0,0,0.5)",
+      "layout": "vertical",
+      "justifyContent": "end",
+      "children": [
+        {
+          "type": "frame",
+          "id": "tnINo",
+          "name": "Bottom Sheet",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "cornerRadius": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "layout": "vertical",
+          "gap": 20,
+          "padding": [
+            12,
+            20,
+            24,
+            20
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "rectangle",
+              "cornerRadius": 2,
+              "id": "Zc9Zr",
+              "name": "Handle",
+              "fill": "#D1D5DB",
+              "width": 40,
+              "height": 4
+            },
+            {
+              "type": "frame",
+              "id": "ftLW0",
+              "name": "Header",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "fNloA",
+                  "name": "titleText",
+                  "fill": "#111827",
+                  "content": "홍길동 닦달하기",
+                  "fontFamily": "Pretendard",
+                  "fontSize": 18,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "N1vmg",
+                  "name": "subtitleText",
+                  "fill": "#9CA3AF",
+                  "content": "한 사람에게 하루 한 번만 닦달할 수 있어요",
+                  "fontFamily": "Pretendard",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "KxY0Z",
+              "name": "Message Input",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 6,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "n9v1d",
+                  "name": "Textarea",
+                  "width": "fill_container",
+                  "height": 72,
+                  "fill": "#F9FAFB",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "#E5E7EB"
+                  },
+                  "padding": 12,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ohnqx",
+                      "name": "placeholder",
+                      "fill": "#9CA3AF",
+                      "content": "닦달 메시지를 입력하세요 (선택)",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "GknHn",
+                  "name": "charCount",
+                  "fill": "#9CA3AF",
+                  "content": "0/50",
+                  "textAlign": "right",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "fvrMl",
+              "name": "Buttons",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "c140b",
+                  "name": "Nudge Button",
+                  "width": "fill_container",
+                  "height": 52,
+                  "fill": "#967B5D",
+                  "cornerRadius": 14,
+                  "gap": 8,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "HB0Je",
+                      "name": "nudgeIcon",
+                      "content": "👉",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ADZOB",
+                      "name": "nudgeLabel",
+                      "fill": "#FFFFFF",
+                      "content": "닦달하기",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "GYzoA",
+                  "name": "Secondary Actions",
+                  "width": "fill_container",
+                  "gap": 10,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "09p6I",
+                      "name": "Locker Btn",
+                      "width": "fill_container",
+                      "height": 44,
+                      "fill": "#F5F0EB",
+                      "cornerRadius": 12,
+                      "gap": 6,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "iUmPj",
+                          "name": "lockerIcon",
+                          "content": "🗃️",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Wxxha",
+                          "name": "lockerLabel",
+                          "fill": "#967B5D",
+                          "content": "락커 보기",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "mjoHg",
+                      "name": "Praise Btn",
+                      "width": "fill_container",
+                      "height": 44,
+                      "fill": "#F5F0EB",
+                      "cornerRadius": 12,
+                      "gap": 6,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "gjFUL",
+                          "name": "praiseIcon",
+                          "content": "💌",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "bX865",
+                          "name": "praiseLabel",
+                          "fill": "#967B5D",
+                          "content": "칭찬하기",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "vgTJc",
+      "x": 450,
+      "y": -27,
+      "name": "Landing Page v2",
+      "clip": true,
+      "width": 1440,
+      "fill": "#FFFFFF",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "wLW5I",
+          "name": "Header",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "padding": [
+            20,
+            80
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "vonhi",
+              "name": "logo",
+              "fill": "#111827",
+              "content": "락커룸",
+              "fontFamily": "Pretendard",
+              "fontSize": 20,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "frame",
+              "id": "DufKc",
+              "name": "navGroup",
+              "gap": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "PlFzq",
+                  "name": "nav1",
+                  "fill": "#6B7280",
+                  "content": "기능",
+                  "fontFamily": "Pretendard",
+                  "fontSize": 14,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "3cTTi",
+                  "name": "nav2",
+                  "fill": "#6B7280",
+                  "content": "설치 방법",
+                  "fontFamily": "Pretendard",
+                  "fontSize": 14,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "frame",
+                  "id": "5TyCM",
+                  "name": "ctaBtn",
+                  "fill": "#1D7C50",
+                  "cornerRadius": 8,
+                  "padding": [
+                    10,
+                    24
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "TfxN8",
+                      "name": "ctaText",
+                      "fill": "#FFFFFF",
+                      "content": "시작하기",
+                      "fontFamily": "Pretendard",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "595YX",
+          "name": "Hero Section",
+          "clip": true,
+          "width": "fill_container",
+          "height": 720,
+          "layout": "none",
+          "children": [
+            {
+              "type": "frame",
+              "id": "9Llip",
+              "x": 0,
+              "y": 0,
+              "name": "Hero BG",
+              "metadata": {
+                "type": "unsplash",
+                "username": "junhochak",
+                "link": "https://unsplash.com/@junhochak",
+                "author": "JUNHØ"
+              },
+              "width": 1440,
+              "height": 720,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "https://images.unsplash.com/photo-1618536515642-e08a9ba1a006?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzEzMTY4MzB8&ixlib=rb-4.1.0&q=80&w=1080",
+                "mode": "fill"
+              }
+            },
+            {
+              "type": "rectangle",
+              "id": "fJ7zj",
+              "x": 0,
+              "y": 0,
+              "name": "Overlay",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 180,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#000000E6",
+                    "position": 0
+                  },
+                  {
+                    "color": "#00000080",
+                    "position": 1
+                  }
+                ]
+              },
+              "width": 1440,
+              "height": 720
+            },
+            {
+              "type": "frame",
+              "id": "hnktd",
+              "x": 0,
+              "y": 0,
+              "name": "Hero Content",
+              "width": 1440,
+              "height": 720,
+              "layout": "vertical",
+              "gap": 28,
+              "padding": [
+                0,
+                80,
+                80,
+                80
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "wcViG",
+                  "name": "heroBadge",
+                  "fill": "#FFFFFF1A",
+                  "cornerRadius": 20,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "#FFFFFF33"
+                  },
+                  "padding": [
+                    6,
+                    16
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "u0Htd",
+                      "name": "heroBadgeText",
+                      "fill": "#FFFFFFCC",
+                      "content": "아마추어 스포츠 팀 플랫폼",
+                      "fontFamily": "Pretendard",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "xTLVY",
+                  "name": "heroH1",
+                  "fill": "#FFFFFF",
+                  "textGrowth": "fixed-width",
+                  "width": 800,
+                  "content": "성장은\n프로의 전유물이\n아니다.",
+                  "lineHeight": 1.1,
+                  "fontFamily": "Pretendard",
+                  "fontSize": 72,
+                  "fontWeight": "bold",
+                  "letterSpacing": -2
+                },
+                {
+                  "type": "text",
+                  "id": "cw4na",
+                  "name": "heroSub",
+                  "fill": "#FFFFFFB3",
+                  "textGrowth": "fixed-width",
+                  "width": 600,
+                  "content": "출석 관리부터 훈련 일지, MVP 투표까지.\n아마추어 팀도 성장할 수 있는 구조를 만듭니다.",
+                  "lineHeight": 1.7,
+                  "fontFamily": "Pretendard",
+                  "fontSize": 18,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "cZXZj",
+                  "name": "heroCtas",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "GLQUp",
+                      "name": "heroPrimary",
+                      "fill": "#1D7C50",
+                      "cornerRadius": 8,
+                      "padding": [
+                        16,
+                        32
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "4Lphj",
+                          "name": "heroPrimaryText",
+                          "fill": "#FFFFFF",
+                          "content": "무료로 시작하기",
+                          "fontFamily": "Pretendard",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "cvbWz",
+                      "name": "heroSecondary",
+                      "cornerRadius": 8,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "#FFFFFF4D"
+                      },
+                      "padding": [
+                        16,
+                        32
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "svrM7",
+                          "name": "heroSecondaryText",
+                          "fill": "#FFFFFFCC",
+                          "content": "기능 살펴보기",
+                          "fontFamily": "Pretendard",
+                          "fontSize": 16,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "9SKan",
+          "name": "Problem Section",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 64,
+          "padding": [
+            100,
+            80
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "itmF1",
+              "name": "probHeader",
+              "width": 700,
+              "layout": "vertical",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "QQb4Z",
+                  "name": "probBadge",
+                  "fill": "#1D7C50",
+                  "content": "PROBLEM",
+                  "fontFamily": "Pretendard",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "XvHtS",
+                  "name": "probTitle",
+                  "fill": "#111827",
+                  "textGrowth": "fixed-width",
+                  "width": 700,
+                  "content": "아마추어 축구팀은\n성장하기 어려운 구조에 놓여 있습니다",
+                  "lineHeight": 1.3,
+                  "textAlign": "center",
+                  "fontFamily": "Pretendard",
+                  "fontSize": 36,
+                  "fontWeight": "bold",
+                  "letterSpacing": -1
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "dLTay",
+              "name": "probCards",
+              "width": "fill_container",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "sANuY",
+                  "name": "card1",
+                  "width": "fill_container",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "#E5E7EB"
+                  },
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 32,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "bTJ3x",
+                      "name": "card1Num",
+                      "fill": "#1D7C50",
+                      "content": "01",
+                      "fontFamily": "Pretendard",
+                      "fontSize": 14,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "eAhtP",
+                      "name": "card1Title",
+                      "fill": "#111827",
+                      "content": "소수에게 집중되는 운영 부담",
+                      "fontFamily": "Pretendard",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "5OcD2",
+                      "name": "card1Desc",
+                      "fill": "#6B7280",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "출석 확인, 팀 편성, 장비 준비 같은 반복 업무가 한두 명에게 쏠립니다. 부담이 쌓이면 핵심 인력이 빠지고, 팀이 흔들립니다.",
+                      "lineHeight": 1.7,
+                      "fontFamily": "Pretendard",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "SyqSk",
+                  "name": "card2",
+                  "width": "fill_container",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "#E5E7EB"
+                  },
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 32,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Bj8h3",
+                      "name": "card2Num",
+                      "fill": "#1D7C50",
+                      "content": "02",
+                      "fontFamily": "Pretendard",
+                      "fontSize": 14,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Zjo8i",
+                      "name": "card2Title",
+                      "fill": "#111827",
+                      "content": "축적되지 않는 팀의 경험",
+                      "fontFamily": "Pretendard",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "vIXqw",
+                      "name": "card2Desc",
+                      "fill": "#6B7280",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "매주 훈련하지만 기록이 남지 않습니다. 뭐가 좋아졌는지도 모르고, 팀의 기억은 카톡방에 묻혀 사라집니다.",
+                      "lineHeight": 1.7,
+                      "fontFamily": "Pretendard",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ydaID",
+                  "name": "card3",
+                  "width": "fill_container",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "#E5E7EB"
+                  },
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 32,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "34PnN",
+                      "name": "card3Num",
+                      "fill": "#1D7C50",
+                      "content": "03",
+                      "fontFamily": "Pretendard",
+                      "fontSize": 14,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "b1MQs",
+                      "name": "card3Title",
+                      "fill": "#111827",
+                      "content": "체감되지 않는 성장",
+                      "fontFamily": "Pretendard",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "DxkqH",
+                      "name": "card3Desc",
+                      "fill": "#6B7280",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "노력이 기록되지 않으니 성장을 실감하지 못합니다. 동기가 떨어지고, 팀은 매 시즌 제자리에 머뭅니다.",
+                      "lineHeight": 1.7,
+                      "fontFamily": "Pretendard",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "YtyFv",
+          "name": "Solution Section",
+          "width": "fill_container",
+          "fill": "#F9FAFB",
+          "layout": "vertical",
+          "gap": 64,
+          "padding": [
+            100,
+            80
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "0dKPM",
+              "name": "solHeader",
+              "width": 700,
+              "layout": "vertical",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "rez3r",
+                  "name": "solBadge",
+                  "fill": "#1D7C50",
+                  "content": "SOLUTION",
+                  "fontFamily": "Pretendard",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "rphtd",
+                  "name": "solTitle",
+                  "fill": "#111827",
+                  "content": "락커룸이 바꾸는 구조",
+                  "textAlign": "center",
+                  "fontFamily": "Pretendard",
+                  "fontSize": 36,
+                  "fontWeight": "bold",
+                  "letterSpacing": -1
+                },
+                {
+                  "type": "text",
+                  "id": "uQ7Il",
+                  "name": "solDesc",
+                  "fill": "#6B7280",
+                  "content": "반복 업무는 시스템이 대신하고, 팀의 모든 활동은 기록으로 남습니다.",
+                  "textAlign": "center",
+                  "fontFamily": "Pretendard",
+                  "fontSize": 18,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "TKJUO",
+              "name": "solGrid",
+              "width": "fill_container",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "05bq0",
+                  "name": "sol1",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "#E5E7EB"
+                  },
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 28,
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "hTCYx",
+                      "name": "sol1Icon",
+                      "width": 24,
+                      "height": 24,
+                      "iconFontName": "settings",
+                      "iconFontFamily": "lucide",
+                      "fill": "#1D7C50"
+                    },
+                    {
+                      "type": "text",
+                      "id": "RBcyC",
+                      "name": "sol1Title",
+                      "fill": "#111827",
+                      "content": "운영의 시스템화",
+                      "fontFamily": "Pretendard",
+                      "fontSize": 16,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "3r1NB",
+                      "name": "sol1Desc",
+                      "fill": "#6B7280",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "출석, 팀 배정, 장비, 조끼 세탁까지 규칙 기반으로 자동 관리",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Pretendard",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "BQ877",
+                  "name": "sol2",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "#E5E7EB"
+                  },
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 28,
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "edqmq",
+                      "name": "sol2Icon",
+                      "width": 24,
+                      "height": 24,
+                      "iconFontName": "database",
+                      "iconFontFamily": "lucide",
+                      "fill": "#1D7C50"
+                    },
+                    {
+                      "type": "text",
+                      "id": "0wTxo",
+                      "name": "sol2Title",
+                      "fill": "#111827",
+                      "content": "활동의 축적",
+                      "fontFamily": "Pretendard",
+                      "fontSize": 16,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "s5HtN",
+                      "name": "sol2Desc",
+                      "fill": "#6B7280",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "출석, 훈련, 경기 참여를 기록으로 남겨 변화를 추적",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Pretendard",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "BMSGA",
+                  "name": "sol3",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "#E5E7EB"
+                  },
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 28,
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "9Neyp",
+                      "name": "sol3Icon",
+                      "width": 24,
+                      "height": 24,
+                      "iconFontName": "trophy",
+                      "iconFontFamily": "lucide",
+                      "fill": "#1D7C50"
+                    },
+                    {
+                      "type": "text",
+                      "id": "n0LKt",
+                      "name": "sol3Title",
+                      "fill": "#111827",
+                      "content": "기여의 가시화",
+                      "fontFamily": "Pretendard",
+                      "fontSize": 16,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "VfRug",
+                      "name": "sol3Desc",
+                      "fill": "#6B7280",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "MVP 투표, 출석 기록으로 개인의 참여가 보이고 인정받는 경험",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Pretendard",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "YsOIT",
+                  "name": "sol4",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "#E5E7EB"
+                  },
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 28,
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "UJjTU",
+                      "name": "sol4Icon",
+                      "width": 24,
+                      "height": 24,
+                      "iconFontName": "trending-up",
+                      "iconFontFamily": "lucide",
+                      "fill": "#1D7C50"
+                    },
+                    {
+                      "type": "text",
+                      "id": "prTK4",
+                      "name": "sol4Title",
+                      "fill": "#111827",
+                      "content": "성장의 구조화",
+                      "fontFamily": "Pretendard",
+                      "fontSize": 16,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ZxFmO",
+                      "name": "sol4Desc",
+                      "fill": "#6B7280",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "축적된 기록으로 변화를 확인하고 피드백이 반복되는 구조",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Pretendard",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "nQMQy",
+          "name": "Features Section",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 80,
+          "padding": [
+            100,
+            80
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "9FUoN",
+              "name": "featHeader",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "28Uab",
+                  "name": "featBadge",
+                  "fill": "#1D7C50",
+                  "content": "FEATURES",
+                  "fontFamily": "Pretendard",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "FSIoI",
+                  "name": "featTitle",
+                  "fill": "#111827",
+                  "content": "팀에 필요한 모든 것, 한 곳에서",
+                  "textAlign": "center",
+                  "fontFamily": "Pretendard",
+                  "fontSize": 36,
+                  "fontWeight": "bold",
+                  "letterSpacing": -1
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "hB7V5",
+              "name": "feat1",
+              "width": "fill_container",
+              "gap": 64,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "zMe8M",
+                  "name": "feat1Text",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Ckz03",
+                      "name": "feat1Badge",
+                      "fill": "#1D7C501A",
+                      "cornerRadius": 20,
+                      "padding": [
+                        4,
+                        12
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "3jFCu",
+                          "name": "feat1BadgeText",
+                          "fill": "#1D7C50",
+                          "content": "운영 자동화",
+                          "fontFamily": "Pretendard",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "KM6CC",
+                      "name": "feat1Title",
+                      "fill": "#111827",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "출석부터 팀 편성까지,\n운영이 자동으로 돌아갑니다",
+                      "lineHeight": 1.4,
+                      "fontFamily": "Pretendard",
+                      "fontSize": 28,
+                      "fontWeight": "bold",
+                      "letterSpacing": -0.5
+                    },
+                    {
+                      "type": "text",
+                      "id": "BuaGv",
+                      "name": "feat1Desc",
+                      "fill": "#6B7280",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "RSVP로 참석 여부를 파악하고, 체크인으로 출석을 확인합니다. 세션별 팀 배정, 장비 담당, 조끼 세탁 순서까지 시스템이 대신합니다.",
+                      "lineHeight": 1.7,
+                      "fontFamily": "Pretendard",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "TSq20",
+                  "name": "feat1Img",
+                  "metadata": {
+                    "type": "unsplash",
+                    "username": "salaheregouane",
+                    "link": "https://unsplash.com/@salaheregouane",
+                    "author": "Salah Regouane"
+                  },
+                  "clip": true,
+                  "width": 560,
+                  "height": 400,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "https://images.unsplash.com/photo-1751394217977-1eb57e50bbc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzEzMTY4OTN8&ixlib=rb-4.1.0&q=80&w=1080",
+                    "mode": "fill"
+                  },
+                  "cornerRadius": 12
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "gNOaj",
+              "name": "feat2",
+              "width": "fill_container",
+              "gap": 64,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "A8JTI",
+                  "name": "feat2Img",
+                  "metadata": {
+                    "type": "unsplash",
+                    "username": "aklawrence",
+                    "link": "https://unsplash.com/@aklawrence",
+                    "author": "Amanda Lawrence"
+                  },
+                  "clip": true,
+                  "width": 560,
+                  "height": 400,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "https://images.unsplash.com/photo-1727812100184-f4b319443a74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzEzMTY5MjF8&ixlib=rb-4.1.0&q=80&w=1080",
+                    "mode": "fill"
+                  },
+                  "cornerRadius": 12
+                },
+                {
+                  "type": "frame",
+                  "id": "F3XL9",
+                  "name": "feat2Text",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "NGuAS",
+                      "name": "feat2Badge",
+                      "fill": "#1118270D",
+                      "cornerRadius": 20,
+                      "padding": [
+                        4,
+                        12
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "vkKxB",
+                          "name": "feat2BadgeText",
+                          "fill": "#111827",
+                          "content": "기록과 성장",
+                          "fontFamily": "Pretendard",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "tFmJM",
+                      "name": "feat2Title",
+                      "fill": "#111827",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "훈련 일지로 기록하고,\nMVP 투표로 인정받습니다",
+                      "lineHeight": 1.4,
+                      "fontFamily": "Pretendard",
+                      "fontSize": 28,
+                      "fontWeight": "bold",
+                      "letterSpacing": -0.5
+                    },
+                    {
+                      "type": "text",
+                      "id": "QQS5e",
+                      "name": "feat2Desc",
+                      "fill": "#6B7280",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "매 훈련 후 일지를 남기고, 팀원을 멘션하고, 사진으로 순간을 기록합니다. MVP 투표로 오늘의 주인공을 뽑고, 전광판에서 함께 축하합니다.",
+                      "lineHeight": 1.7,
+                      "fontFamily": "Pretendard",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "jgG5p",
+              "name": "feat3",
+              "width": "fill_container",
+              "gap": 64,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "aX2DN",
+                  "name": "feat3Text",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "lzEVA",
+                      "name": "feat3Badge",
+                      "fill": "#1118270D",
+                      "cornerRadius": 20,
+                      "padding": [
+                        4,
+                        12
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "qyUTM",
+                          "name": "feat3BadgeText",
+                          "fill": "#111827",
+                          "content": "팀 유대감",
+                          "fontFamily": "Pretendard",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "miXQs",
+                      "name": "feat3Title",
+                      "fill": "#111827",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "필드 밖에서도\n팀은 연결됩니다",
+                      "lineHeight": 1.4,
+                      "fontFamily": "Pretendard",
+                      "fontSize": 28,
+                      "fontWeight": "bold",
+                      "letterSpacing": -0.5
+                    },
+                    {
+                      "type": "text",
+                      "id": "0oGwR",
+                      "name": "feat3Desc",
+                      "fill": "#6B7280",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "락커 쪽지로 팀원을 칭찬하고, 닦달로 일지를 독려합니다. 피드에서 팀의 하루를 함께 돌아보며, 경기장 밖에서도 이야기가 이어집니다.",
+                      "lineHeight": 1.7,
+                      "fontFamily": "Pretendard",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Txvcx",
+                  "name": "feat3Img",
+                  "metadata": {
+                    "type": "unsplash",
+                    "username": "erimbenli",
+                    "link": "https://unsplash.com/@erimbenli",
+                    "author": "Erim Berk Benli"
+                  },
+                  "clip": true,
+                  "width": 560,
+                  "height": 400,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "https://images.unsplash.com/photo-1723669424783-dca626422101?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzEzMTY5MjJ8&ixlib=rb-4.1.0&q=80&w=1080",
+                    "mode": "fill"
+                  },
+                  "cornerRadius": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Zj4nP",
+          "name": "How to Install",
+          "width": "fill_container",
+          "fill": "#F9FAFB",
+          "layout": "vertical",
+          "gap": 64,
+          "padding": [
+            100,
+            80
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "D3yKi",
+              "name": "howtoHeader",
+              "layout": "vertical",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "VJL4l",
+                  "name": "howtoBadge",
+                  "fill": "#1D7C50",
+                  "content": "GET STARTED",
+                  "fontFamily": "Pretendard",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "uRAzk",
+                  "name": "howtoTitle",
+                  "fill": "#111827",
+                  "content": "앱스토어 필요 없이, 30초면 끝",
+                  "textAlign": "center",
+                  "fontFamily": "Pretendard",
+                  "fontSize": 36,
+                  "fontWeight": "bold",
+                  "letterSpacing": -1
+                },
+                {
+                  "type": "text",
+                  "id": "mvvDw",
+                  "name": "howtoSub",
+                  "fill": "#6B7280",
+                  "content": "웹 브라우저에서 바로 설치하는 PWA 앱입니다.",
+                  "fontFamily": "Pretendard",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "3wB8P",
+              "name": "steps",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ZNUGr",
+                  "name": "s1",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "#E5E7EB"
+                  },
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": [
+                    40,
+                    28
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Slx3j",
+                      "name": "s1Num",
+                      "width": 40,
+                      "height": 40,
+                      "fill": "#111827",
+                      "cornerRadius": 20,
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "kAuGi",
+                          "name": "s1NumT",
+                          "fill": "#FFFFFF",
+                          "content": "1",
+                          "fontFamily": "Pretendard",
+                          "fontSize": 16,
+                          "fontWeight": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "MCrm7",
+                      "name": "s1Title",
+                      "fill": "#111827",
+                      "content": "사이트 접속",
+                      "fontFamily": "Pretendard",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "E4wAm",
+                      "name": "s1Desc",
+                      "fill": "#6B7280",
+                      "textGrowth": "fixed-width",
+                      "width": 220,
+                      "content": "모바일 브라우저에서\n락커룸 주소로 접속",
+                      "lineHeight": 1.6,
+                      "textAlign": "center",
+                      "fontFamily": "Pretendard",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "RDOhs",
+                  "name": "s2",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "#E5E7EB"
+                  },
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": [
+                    40,
+                    28
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Q9UK0",
+                      "name": "s2Num",
+                      "width": 40,
+                      "height": 40,
+                      "fill": "#111827",
+                      "cornerRadius": 20,
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "cCd4O",
+                          "name": "s2NumT",
+                          "fill": "#FFFFFF",
+                          "content": "2",
+                          "fontFamily": "Pretendard",
+                          "fontSize": 16,
+                          "fontWeight": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "T7brz",
+                      "name": "s2Title",
+                      "fill": "#111827",
+                      "content": "홈 화면에 추가",
+                      "fontFamily": "Pretendard",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "kcsQS",
+                      "name": "s2Desc",
+                      "fill": "#6B7280",
+                      "textGrowth": "fixed-width",
+                      "width": 220,
+                      "content": "공유 → 홈 화면에 추가\n탭 한 번이면 설치 완료",
+                      "lineHeight": 1.6,
+                      "textAlign": "center",
+                      "fontFamily": "Pretendard",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "k8LsB",
+                  "name": "s3",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "#E5E7EB"
+                  },
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": [
+                    40,
+                    28
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "2WdVr",
+                      "name": "s3Num",
+                      "width": 40,
+                      "height": 40,
+                      "fill": "#1D7C50",
+                      "cornerRadius": 20,
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "FxOay",
+                          "name": "s3NumT",
+                          "fill": "#FFFFFF",
+                          "content": "3",
+                          "fontFamily": "Pretendard",
+                          "fontSize": 16,
+                          "fontWeight": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "XEXDc",
+                      "name": "s3Title",
+                      "fill": "#111827",
+                      "content": "팀 만들고 시작",
+                      "fontFamily": "Pretendard",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "mY4Ai",
+                      "name": "s3Desc",
+                      "fill": "#6B7280",
+                      "textGrowth": "fixed-width",
+                      "width": 220,
+                      "content": "팀을 생성하고 초대 코드를\n팀원에게 공유하세요",
+                      "lineHeight": 1.6,
+                      "textAlign": "center",
+                      "fontFamily": "Pretendard",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "rg2dN",
+          "name": "Sport Note",
+          "width": "fill_container",
+          "fill": "#F9FAFB",
+          "gap": 6,
+          "padding": [
+            24,
+            80
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "QvU7h",
+              "name": "noteText",
+              "fill": "#6B7280",
+              "content": "현재 축구팀을 중심으로 운영 중입니다. 다른 종목이라면",
+              "fontFamily": "Pretendard",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "Ckk8n",
+              "name": "noteLink",
+              "fill": "#1D7C50",
+              "content": "문의하기",
+              "fontFamily": "Pretendard",
+              "fontSize": 14,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "ROggP",
+              "name": "noteSuffix",
+              "fill": "#6B7280",
+              "content": "로 알려주세요.",
+              "fontFamily": "Pretendard",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "NCbpn",
+          "name": "Final CTA",
+          "clip": true,
+          "width": "fill_container",
+          "height": 480,
+          "layout": "none",
+          "children": [
+            {
+              "type": "frame",
+              "id": "ahf2R",
+              "x": 0,
+              "y": 0,
+              "name": "CTA BG",
+              "metadata": {
+                "type": "unsplash",
+                "username": "bentofan",
+                "link": "https://unsplash.com/@bentofan",
+                "author": "Ben Tofan"
+              },
+              "width": 1440,
+              "height": 480,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "https://images.unsplash.com/photo-1630890125280-e91611d1d678?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzEzMTY5NjF8&ixlib=rb-4.1.0&q=80&w=1080",
+                "mode": "fill"
+              }
+            },
+            {
+              "type": "rectangle",
+              "id": "489XO",
+              "x": 0,
+              "y": 0,
+              "name": "ctaOverlay",
+              "fill": "#000000CC",
+              "width": 1440,
+              "height": 480
+            },
+            {
+              "type": "frame",
+              "id": "Vha5R",
+              "x": 0,
+              "y": 0,
+              "name": "ctaContent",
+              "width": 1440,
+              "height": 480,
+              "layout": "vertical",
+              "gap": 28,
+              "padding": [
+                0,
+                80
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "3BdoA",
+                  "name": "ctaTitle",
+                  "fill": "#FFFFFF",
+                  "textGrowth": "fixed-width",
+                  "width": 600,
+                  "content": "우리 팀의 성장,\n지금 시작하세요",
+                  "lineHeight": 1.3,
+                  "textAlign": "center",
+                  "fontFamily": "Pretendard",
+                  "fontSize": 44,
+                  "fontWeight": "bold",
+                  "letterSpacing": -1
+                },
+                {
+                  "type": "text",
+                  "id": "MDXav",
+                  "name": "ctaSub",
+                  "fill": "#FFFFFFB3",
+                  "content": "가입비도, 설치도 없습니다. 팀을 만들고 바로 시작하세요.",
+                  "textAlign": "center",
+                  "fontFamily": "Pretendard",
+                  "fontSize": 18,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "ass34",
+                  "name": "ctaButton",
+                  "fill": "#1D7C50",
+                  "cornerRadius": 8,
+                  "padding": [
+                    16,
+                    40
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ZUFqw",
+                      "name": "ctaBtnText",
+                      "fill": "#FFFFFF",
+                      "content": "무료로 시작하기",
+                      "fontFamily": "Pretendard",
+                      "fontSize": 16,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "LZz2J",
+                  "name": "ctaTrust",
+                  "fill": "#FFFFFF66",
+                  "content": "설치 없이 웹에서 바로 · 팀 전용 비공개 공간 · 언제든 무료",
+                  "fontFamily": "Pretendard",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "qwz0y",
+          "name": "Footer",
+          "width": "fill_container",
+          "fill": "#000000",
+          "padding": [
+            28,
+            80
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "EuwIp",
+              "name": "footerLeft",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "T5S0J",
+                  "name": "footerLogo",
+                  "fill": "#FFFFFF",
+                  "content": "락커룸",
+                  "fontFamily": "Pretendard",
+                  "fontSize": 15,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "Nm54o",
+                  "name": "footerDot",
+                  "fill": "#4B5563",
+                  "content": "·",
+                  "fontFamily": "Pretendard",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "eze8d",
+                  "name": "footerTag",
+                  "fill": "#6B7280",
+                  "content": "성장은 프로의 전유물이 아니다.",
+                  "fontFamily": "Pretendard",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "xO5yH",
+              "name": "footerRight",
+              "fill": "#4B5563",
+              "content": "© 2026 락커룸",
+              "fontFamily": "Pretendard",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
